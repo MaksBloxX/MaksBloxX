@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="84" viewBox="0 0 900 84" fill="none">
+  <defs>
+    <linearGradient id="b-acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#31A8FF"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="b-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#31A8FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7C3AED" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#31A8FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="b-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#31A8FF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#31A8FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <defs>
+    <clipPath id="b-clip"><rect width="900" height="84" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#b-clip)">
+    <rect width="900" height="84" fill="#161b22"/>
+    <rect width="900" height="84" fill="url(#b-acc)" fill-opacity="0.07"/>
+    <circle cx="872" cy="8" r="140" fill="url(#b-glow)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="83" rx="15.5" stroke="#30363d"/>
+  <rect x="20" y="18" width="48" height="48" rx="12" fill="url(#b-acc)"/>
+  <text x="44" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" text-anchor="middle">⚙️</text>
+  <text x="86" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e6edf3" letter-spacing="2">CI/CD PIPELINES</text>
+  <rect x="87" y="58" width="72" height="3" rx="1.5" fill="url(#b-acc)"/>
+</svg>
