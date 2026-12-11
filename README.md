@@ -113,7 +113,7 @@ Right now I'm leveling up in **DSA, machine learning and Verilog** — aiming fo
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MaksBloxX/MaksBloxX/output/github-snake.svg" alt="Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/MaksBloxX/MaksBloxX/output/github-snake-dark.svg" alt="Contribution Snake" />
 </p>
 
 <img src="assets/divider.svg" alt="" width="100%" />
