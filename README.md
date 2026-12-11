@@ -2,7 +2,7 @@
      Reduan-style redesign · assets/ folder-e 14-ta SVG upload koro
      Project card description gulo edit korte: assets/card-*.svg
      (regenerate: python3 gen_assets.py)
-     ============================================================ -->
+     ============================================================ --> 
 
 <p align="center">
   <img src="assets/header.svg" alt="Md. Makshedul Islam — CSE Undergraduate" width="100%" />
