@@ -109,7 +109,7 @@ Right now I'm leveling up in **DSA, machine learning and Verilog** — aiming fo
 </p>
 
 <p align="center">
-  <img src="trophy.svg" alt="GitHub Trophies" />
+  <img src="https://github-trophies.devomb.com/?username=MaksBloxX&theme=onedark&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies" />
 </p>
 
 <p align="center">
